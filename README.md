@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/mkhalidh](https://github.com/mkhalidh)
 
-- 💬 Currently Interest in **react,gsap,javascript**
+- 💬 Interested in **react,gsap,javascript**
 
 - 📫 How to reach me **mkhalidh619@gmail.com**
 
