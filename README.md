@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Khalid</h1>
 <h3 align="center">A passionate web-developer</h3>
 
-- 🌱 I’m currently learning **NodeJs,SQL**
+- 🌱 I’m currently learning **ML**
 
 - 👨‍💻 All of my projects are available at [https://github.com/mkhalidh](https://github.com/mkhalidh)
 
