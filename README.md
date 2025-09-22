@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Khalid</h1>
+<h1 align="center">Hello, I'm Khalid</h1>
 <h3 align="center">A passionate web-developer</h3>
 
 - 🌱 I’m currently learning **ML**
