@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/mkhalidh](https://github.com/mkhalidh)
 
-- 💬 Interested in **react,gsap,javascript**
+- 💬 Interested in *MERN,Python,Springboot-Java**
 
 - 📫 How to reach me **mkhalidh619@gmail.com**
 
